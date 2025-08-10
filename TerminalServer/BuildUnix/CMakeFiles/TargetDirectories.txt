@@ -1,0 +1,5 @@
+/mnt/c/users/vxvx/source/repos/terminalserver/BuildUnix/CMakeFiles/edit_cache.dir
+/mnt/c/users/vxvx/source/repos/terminalserver/BuildUnix/CMakeFiles/rebuild_cache.dir
+/mnt/c/users/vxvx/source/repos/terminalserver/BuildUnix/TerminalServer/CMakeFiles/terminal_server_CL.dir
+/mnt/c/users/vxvx/source/repos/terminalserver/BuildUnix/TerminalServer/CMakeFiles/edit_cache.dir
+/mnt/c/users/vxvx/source/repos/terminalserver/BuildUnix/TerminalServer/CMakeFiles/rebuild_cache.dir

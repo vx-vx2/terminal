@@ -1,0 +1,5 @@
+C:/Users/vxvx/source/repos/TerminalServer/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/vxvx/source/repos/TerminalServer/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/vxvx/source/repos/TerminalServer/out/build/x64-debug/TerminalServer/CMakeFiles/terminal_server_CL.dir
+C:/Users/vxvx/source/repos/TerminalServer/out/build/x64-debug/TerminalServer/CMakeFiles/edit_cache.dir
+C:/Users/vxvx/source/repos/TerminalServer/out/build/x64-debug/TerminalServer/CMakeFiles/rebuild_cache.dir
